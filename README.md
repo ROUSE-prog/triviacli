@@ -1,0 +1,1 @@
+A Node.js command-line trivia game focused on travel and leisure. Test your knowledge of destinations, culture, and adventure with timed questions and scoring. To play, clone the repository, navigate into the project folder, and run “node trivia-cli.js” in your terminal to start the game.
